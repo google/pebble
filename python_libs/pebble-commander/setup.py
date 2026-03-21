@@ -43,8 +43,7 @@ setup(
 
     extras_require = {
         'Interactive': [
-            'pebble.loghash>=2.6',
-            'prompt_toolkit>=0.55',
+'prompt_toolkit>=0.55',
         ],
     },
 
